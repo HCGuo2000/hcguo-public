@@ -14,7 +14,10 @@ window.__ModuleLoader__.load({
 		// ctx.get('theme') 返回 undefined，琥珀令牌层被静默跳过，
 		// 于是圣徽与单宽字体健在，唯独所有字体的琥珀色尽失。
 		// 声明硬依赖后由 Cordis 推迟 apply 至 theme 就绪（theme 又传递性保证 slots）。
-		const inject = ['theme'];
+		// 0.3.0-rc.1：theme 自身 inject 仍为 ['slots','locale','remote','configForms']，
+		// 但显式声明 slots 更稳（与官方 brand-official 的 ['slots','theme'] 同规），
+		// 保证 apply 时 ctx.get('slots') 必已就绪。
+		const inject = ['theme', 'slots'];
 
 		/** 注入一段 <style> 并返回移除它的 disposer（正式 client 插件无 styles builtin，故用 DOM）。 */
 		function insertCss(css) {
