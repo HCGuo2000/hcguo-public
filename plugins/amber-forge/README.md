@@ -57,7 +57,7 @@ dsh plugin add https://github.com/HCGuo2000/hcguo-public/tree/main/plugins/amber
 
 ## Compatibility
 
-- Tested on DSH `0.1.7-rc.1`.
+- Tested on DSH `0.4.0-rc.1` (peer range `>=0.4.0-rc.1 <0.5.0-0`, with explicit branches for earlier releases).
 - `@deepseek-ai/*` packages are declared as **peerDependencies**, never dependencies, with explicit prerelease branches so prerelease harness builds resolve.
 
 ## Scope

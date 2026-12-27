@@ -59,7 +59,7 @@ dsh plugin add https://github.com/HCGuo2000/hcguo-public/tree/main/plugins/amber
 
 ## 兼容
 
-- 已在 DSH `0.1.7-rc.1` 上实测。
+- 已在 DSH `0.4.0-rc.1` 上实测（peer 区间 `>=0.4.0-rc.1 <0.5.0-0`，并保留更早版本的显式分支）。
 - 官方 `@deepseek-ai/*` 一律以 **peerDependencies** 声明（绝不进 dependencies），并带显式预发布分支，以便预发布版 harness 正常解析。
 
 ## 说明
